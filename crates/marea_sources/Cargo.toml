@@ -1,0 +1,12 @@
+[package]
+name = "marea_sources"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]
+marea_core.workspace = true
+marea_windows.workspace = true
+anyhow.workspace = true
+serde_json.workspace = true
+ureq = "3"
+windows = { workspace = true, features = ["Win32_Foundation"] }
