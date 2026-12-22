@@ -56,3 +56,7 @@ cargo build --release
 ```
 
 詳細（英語）： [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md).
+
+## ライセンス
+
+[MIT](LICENSE)

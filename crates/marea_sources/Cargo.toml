@@ -2,6 +2,7 @@
 name = "marea_sources"
 edition.workspace = true
 version.workspace = true
+license.workspace = true
 
 [dependencies]
 marea_core.workspace = true

@@ -56,3 +56,7 @@ cargo build --release
 ```
 
 Ayrıntılar (İngilizce): [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md).
+
+## Lisans
+
+[MIT](LICENSE)
